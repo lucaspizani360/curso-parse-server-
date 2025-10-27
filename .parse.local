@@ -1,0 +1,10 @@
+{
+  "applications": {
+    "_default": {
+      "link": "curso-udemy"
+    },
+    "curso-udemy": {
+      "applicationId": "mZmZ5OVWJLRY9kQMIeXrPnZvl37bBFdxjR4tad3O"
+    }
+  }
+}
